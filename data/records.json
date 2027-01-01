@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-31T15:00:58.050481+00:00",
+  "fetched_at": "2027-01-01T15:31:39.187883+00:00",
   "source": "Hillsborough County Clerk + HCPA",
   "date_range": {
-    "from": "12/28/2026",
-    "to": "12/31/2026"
+    "from": "12/29/2026",
+    "to": "01/01/2027"
   },
   "total": 0,
   "with_address": 0,
